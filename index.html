@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 1 Assignment 1</title>
+</head>
+<body>
+    <label for="language">
+        What language was created to add interactivity to the Web? :
+    </label>
+    <input type="text" id="language">
+    <button onclick="showInput()">
+        Submit
+    </button>
+    <script>
+        function showInput() {
+            var answer = document.getElementById("language").value;
+            alert(answer);
+        }
+        var library = prompt("What code library would you prefer - Vue, React, or jQuery?");
+        alert(library);
+    </script>
+</body>
+</html>
